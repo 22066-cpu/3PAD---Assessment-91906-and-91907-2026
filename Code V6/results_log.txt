@@ -1,0 +1,10 @@
+2026-08-06 16:39:51 | Level: Multiplication | Score: 20/20 | Time: 69s | Efficacy: 28.99
+2026-08-06 16:44:23 | Level: Multiplication | Score: 20/20 | Time: 82s | Efficacy: 24.39
+2026-08-06 17:08:02 | Level: Multiplication | Time: 74s | Errors: 6
+2026-08-06 17:31:21 | Level: Order of Operations | Time: 208s | Errors: 10
+2026-08-06 17:34:03 | Level: Algebra | Time: 112s | Errors: 8
+2026-08-06 18:20:07 | User: Ashton | Level: Multiplication | Time: 51s | Errors: 4
+2026-08-06 18:21:59 | User: AshKetchup | Level: Multiplication | Time: 29s | Errors: 0
+2026-08-06 19:06:53 | User: Ashton | Level: Algebra | Time: 145s | Errors: 14
+2026-08-09 21:43:24 | User: Ashton | Level: Multiplication | Time: 42s | Errors: 1
+2026-08-09 21:45:42 | User: Ashton | Level: Multiplication | Time: 45s | Errors: 1
